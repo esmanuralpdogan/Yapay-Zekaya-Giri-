@@ -1,6 +1,12 @@
-# Yapay-Zekaya-Giri-
-Yapay Zekaya Giriş Dersi Uygulamalarım ve Ders Notlarım
-Yapay Zeka ile Görsel Üretimi
+# Yapay Zeka Uygulamalarım
 
-*Kullanılan Resmi Prompt:*
-> A majestic, historically detailed 19th-century Romanticism oil painting of a winged cat soaring through a gloomy, tempestuous sky above a medieval landscape. The central subject is a domestic long-haired brown and black tabby cat with large, realistic feathered wings like a bird of prey, seamlessly emerging from its muscular shoulder blades, wings spread wide in mid-flight. The cat's fur is rugged, natural, and ruffled by the wind, with its paws outstretched in a graceful flying posture, looking focused toward the horizon. The setting is an overcast, stormy historic sky with heavy, dark, rolling clouds and subtle crepuscular rays of pale sunlight breaking through distant rain clouds. Below, a vast medieval European historical panorama unfolds: fortified stone castle towers, gothic cathedral spires, ancient defensive walls, a winding river spanned by an old stone bridge, and a fortified town with faint smoke rising from chimneys, partially veiled in mist and low gloom. Art style: Masterful classical oil painting on aged, textured canvas with visible impasto brushwork, subtle craquelure, and a rich, muted historic palette of burnt umbers, charcoal greys, ochres, deep earth tones, and warm muted highlights. Dramatic chiaroscuro lighting, epic historical atmosphere, inspired by J.M.W. Turner, John Constable, and Caspar David Friedrich. 4:3 aspect ratio, museum-quality composition.
+Bu çalışma alanı, "Yapay Zeka Uygulamalarım" dersinde yapılan uygulamaları ve ders notlarını düzenli biçimde saklamak amacıyla hazırlanmıştır. Amacı; yapay zekanın temel kavramlarını öğrenmek, uygulamalı çalışmalar yapmak ve ders süresince geliştirilen örnekleri sürdürülebilir bir yapıda paylaşmaktır.
+
+## Klasör Yapısı
+
+- **[ders-notlari/](ders-notlari/)**: Ders içeriği, özetler, kavramlar ve kaynaklar için kullanılır.
+- **[uygulamalar/](uygulamalar/)**: Yapay zeka uygulamaları, örnek kodlar ve pratik çalışmalar için kullanılır.
+
+## Görsel Üretim Örneği
+
+Bu çalışma, yapay zeka ile görsel üretimi konusunda oluşturulan örnek bir görseli içermektedir.
